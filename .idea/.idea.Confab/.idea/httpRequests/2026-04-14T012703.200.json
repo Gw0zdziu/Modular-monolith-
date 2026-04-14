@@ -1,0 +1,36 @@
+{
+  "conferences": [
+    {
+      "id": "c2a989d5-f0f1-460c-a656-1f24dd2b11d4",
+      "hostId": "58cbc48d-4356-4552-97e0-03e34cbb2501",
+      "host": {
+        "id": "58cbc48d-4356-4552-97e0-03e34cbb2501",
+        "name": "Host #1",
+        "description": "Host's description #1",
+        "conferences": [
+          {
+            "id": "c2a989d5-f0f1-460c-a656-1f24dd2b11d4",
+            "hostId": "58cbc48d-4356-4552-97e0-03e34cbb2501",
+            "host": null,
+            "name": "Conference #2",
+            "description": "Lorem ipsum #2",
+            "location": "Warszawa",
+            "logoUrl": null,
+            "participantsLimit": 10,
+            "from": "2023-10-27T00:00:00",
+            "to": "2023-10-27T00:00:00"
+          }
+        ]
+      },
+      "name": "Conference #2",
+      "location": "Warszawa",
+      "logoUrl": null,
+      "participantsLimit": 10,
+      "from": "2023-10-27T00:00:00",
+      "to": "2023-10-27T00:00:00"
+    }
+  ],
+  "id": "58cbc48d-4356-4552-97e0-03e34cbb2501",
+  "name": "Host #1",
+  "description": "Host's description #1"
+}

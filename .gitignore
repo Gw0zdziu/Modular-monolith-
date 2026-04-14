@@ -1,0 +1,15 @@
+bin/
+obj/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
+./src/Bootstraper/bin/
+./src/Bootstraper/obj/
+./src/Modules/Conferences/Confab.Modules.Conferences.Api/bin/
+./src/Modules/Conferences/Confab.Modules.Conferences.Api/obj/
+./src/Modules/Conferences/Confab.Modules.Conferences.Core/bin/
+./src/Modules/Conferences/Confab.Modules.Conferences.Core/obj/
+./src/Shared/Confab.Shared.Abstractions/bin/
+./src/Shared/Confab.Shared.Abstractions/obj/
+./src/Shared/Confab.Shared.Infrastructure/bin/
+./src/Shared/Confab.Shared.Infrastructure/obj/

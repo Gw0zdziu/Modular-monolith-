@@ -1,0 +1,11 @@
+{
+  "response": {
+    "errors": [
+      {
+        "code": "host_not_found",
+        "message": "Host with id: f245ee24-4751-4983-8c45-7204f35e6bb4 was not found."
+      }
+    ]
+  },
+  "statusCode": 400
+}

@@ -1,0 +1,86 @@
+@url = http://localhost:5192/conferences-module
+@hostId = 58cbc48d-4356-4552-97e0-03e34cbb2501
+@conferenceId = b5f045b2-819a-443a-9414-63d6590df33d
+
+GET {{url}}
+
+###
+
+GET {{url}}/hosts
+Content-Type: application/json
+
+###
+
+POST {{url}}/hosts
+Content-Type: application/json
+
+{
+  "name": "Host #1",
+  "description": "Host's description #1"
+}
+
+###
+
+GET {{url}}/hosts/{{hostId}}
+
+###
+
+PUT {{url}}/hosts/{{hostId}}
+Content-Type: application/json
+
+{
+    "name": "Host #4",
+    "description": "Lorem Ipsum"
+}
+
+###
+
+DELETE {{url}}/hosts/{{hostId}}
+
+
+/// Conferences
+
+###
+
+GET {{url}}/conferences
+Content-Type: application/json
+
+###
+
+POST {{url}}/conferences
+Content-Type: application/json
+
+{
+  "name": "Conference #2",
+  "description": "Lorem ipsum #2",
+  "hostId": "{{hostId}}",
+  "location": "Warszawa",
+  "logoUrl": null,
+  "participantsLimit": 10,
+  "from": "2023-10-27",
+  "to": "2023-10-27"
+}
+
+###
+
+GET {{url}}/conferences/{{conferenceId}}
+
+###
+
+PUT {{url}}/conferences/{{conferenceId}}
+Content-Type: application/json
+
+{
+  "name": "Conference",
+  "description": "Lorem ipsum",
+  "hostId": "{{hostId}}",
+  "location": "Warszawa",
+  "logoUrl": null,
+  "participantsLimit": 10,
+  "from": "2026-05-11",
+  "to": "2026-05-14"
+}
+
+###
+
+DELETE {{url}}/conferences/{{conferenceId}}

@@ -1,0 +1,11 @@
+{
+  "type": "https://tools.ietf.org/html/rfc9110#section-15.5.1",
+  "title": "One or more validation errors occurred.",
+  "status": 400,
+  "errors": {
+    "Name": [
+      "The Name field is required."
+    ]
+  },
+  "traceId": "00-5a7baf541182e62c7fd831899c5a26c8-3210407b406fa9d9-00"
+}

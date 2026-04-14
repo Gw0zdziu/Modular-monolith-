@@ -1,0 +1,685 @@
+﻿GET http://localhost:5192/conferences-module/hosts
+Content-Type: application/json
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-04-14T192210.200.json
+
+###
+
+DELETE http://localhost:5192/conferences-module/conferences/b5f045b2-819a-443a-9414-63d6590df33d
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+###
+
+DELETE http://localhost:5192/conferences-module/conferences/b5f045b2-819a-443a-9414-63d6590df33d
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-04-14T013849.400.json
+
+###
+
+DELETE http://localhost:5192/conferences-module/conferences/b5f045b2-819a-443a-9414-63d6590df33d
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-04-14T013820.400.json
+
+###
+
+DELETE http://localhost:5192/conferences-module/conferences/b5f045b2-819a-443a-9414-63d6590df33d
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+###
+
+DELETE http://localhost:5192/conferences-module/conferences/b5f045b2-819a-443a-9414-63d6590df33d
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+###
+
+DELETE http://localhost:5192/conferences-module/conferences/b5f045b2-819a-443a-9414-63d6590df33d
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+###
+
+DELETE http://localhost:5192/conferences-module/conferences/b5f045b2-819a-443a-9414-63d6590df33d
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+###
+
+DELETE http://localhost:5192/conferences-module/conferences/b5f045b2-819a-443a-9414-63d6590df33d
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+###
+
+PUT http://localhost:5192/conferences-module/conferences/b5f045b2-819a-443a-9414-63d6590df33d
+Content-Type: application/json
+Content-Length: 228
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Conference",
+  "description": "Lorem ipsum",
+  "hostId": "58cbc48d-4356-4552-97e0-03e34cbb2501",
+  "location": "Warszawa",
+  "logoUrl": null,
+  "participantsLimit": 10,
+  "from": "2026-05-11",
+  "to": "2026-05-14"
+}
+
+###
+
+GET http://localhost:5192/conferences-module/conferences/c2a989d5-f0f1-460c-a656-1f24dd2b11d4
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-04-14T013310.200.json
+
+###
+
+GET http://localhost:5192/conferences-module/conferences
+Content-Type: application/json
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-04-14T013303.200.json
+
+###
+
+POST http://localhost:5192/conferences-module/conferences
+Content-Type: application/json
+Content-Length: 234
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Conference #2",
+  "description": "Lorem ipsum #2",
+  "hostId": "58cbc48d-4356-4552-97e0-03e34cbb2501",
+  "location": "Warszawa",
+  "logoUrl": null,
+  "participantsLimit": 10,
+  "from": "2023-10-27",
+  "to": "2023-10-27"
+}
+
+###
+
+GET http://localhost:5192/conferences-module/conferences/c2a989d5-f0f1-460c-a656-1f24dd2b11d4
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-04-14T013250.200.json
+
+###
+
+GET http://localhost:5192/conferences-module/conferences
+Content-Type: application/json
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-04-14T013219.500.txt
+
+###
+
+GET http://localhost:5192/conferences-module/conferences
+Content-Type: application/json
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-04-14T013204.500.txt
+
+###
+
+GET http://localhost:5192/conferences-module/conferences
+Content-Type: application/json
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-04-14T013058.200.json
+
+###
+
+GET http://localhost:5192/conferences-module/conferences
+Content-Type: application/json
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-04-14T013020.200.json
+
+###
+
+GET http://localhost:5192/conferences-module/hosts/58cbc48d-4356-4552-97e0-03e34cbb2501
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-04-14T012848.200.json
+
+###
+
+GET http://localhost:5192/conferences-module/hosts/58cbc48d-4356-4552-97e0-03e34cbb2501
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-04-14T012703.200.json
+
+###
+
+GET http://localhost:5192/conferences-module/hosts/58cbc48d-4356-4552-97e0-03e34cbb2501
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-04-14T012524.500.txt
+
+###
+
+GET http://localhost:5192/conferences-module/hosts/58cbc48d-4356-4552-97e0-03e34cbb2501
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-04-14T012138.500.txt
+
+###
+
+GET http://localhost:5192/conferences-module/hosts/58cbc48d-4356-4552-97e0-03e34cbb2501
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-04-14T011846.500.txt
+
+###
+
+GET http://localhost:5192/conferences-module/hosts/58cbc48d-4356-4552-97e0-03e34cbb2501
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-04-14T011709.500.txt
+
+###
+
+GET http://localhost:5192/conferences-module/hosts
+Content-Type: application/json
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-04-14T011704.200.json
+
+###
+
+GET http://localhost:5192/conferences-module/hosts/58cbc48d-4356-4552-97e0-03e34cbb2501
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-04-14T000248.500.txt
+
+###
+
+GET http://localhost:5192/conferences-module/hosts
+Content-Type: application/json
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-04-14T000244.200.json
+
+###
+
+POST http://localhost:5192/conferences-module/hosts
+Content-Type: application/json
+Content-Length: 65
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Host #1",
+  "description": "Host's description #1"
+}
+
+###
+
+GET http://localhost:5192/conferences-module/hosts
+Content-Type: application/json
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-04-14T000233.200.json
+
+###
+
+GET http://localhost:5192/conferences-module/hosts/58cbc48d-4356-4552-97e0-03e34cbb2501
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-04-14T000147.500.txt
+
+###
+
+POST http://localhost:5192/conferences-module/conferences
+Content-Type: application/json
+Content-Length: 234
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Conference #2",
+  "description": "Lorem ipsum #2",
+  "hostId": "58cbc48d-4356-4552-97e0-03e34cbb2501",
+  "location": "Warszawa",
+  "logoUrl": null,
+  "participantsLimit": 10,
+  "from": "2023-10-27",
+  "to": "2023-10-27"
+}
+
+###
+
+POST http://localhost:5192/conferences-module/hosts
+Content-Type: application/json
+Content-Length: 65
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Host #1",
+  "description": "Host's description #1"
+}
+
+###
+
+POST http://localhost:5192/conferences-module/conferences
+Content-Type: application/json
+Content-Length: 234
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Conference #2",
+  "description": "Lorem ipsum #2",
+  "hostId": "e7a804cd-0367-4789-87aa-063d375c8513",
+  "location": "Warszawa",
+  "logoUrl": null,
+  "participantsLimit": 10,
+  "from": "2023-10-27",
+  "to": "2023-10-27"
+}
+
+<> 2026-04-13T235533.500.txt
+
+###
+
+POST http://localhost:5192/conferences-module/conferences
+Content-Type: application/json
+Content-Length: 236
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Conference #2",
+  "description": "Lorem ipsum #2",
+  "hostId": "e7a804cd-0367-4789-87aa-063d375c8513",
+  "location": "Warszawa",
+  "logoUrl": null,
+  "participantsLimit": 10,
+  "from": "2023-10-27Z",
+  "to": "2023-10-27Z"
+}
+
+<> 2026-04-13T235524.400.json
+
+###
+
+POST http://localhost:5192/conferences-module/conferences
+Content-Type: application/json
+Content-Length: 234
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Conference #2",
+  "description": "Lorem ipsum #2",
+  "hostId": "e7a804cd-0367-4789-87aa-063d375c8513",
+  "location": "Warszawa",
+  "logoUrl": null,
+  "participantsLimit": 10,
+  "from": "2021-05-11",
+  "to": "2021-05-14"
+}
+
+<> 2026-04-13T235423.500.txt
+
+###
+
+POST http://localhost:5192/conferences-module/conferences
+Content-Type: application/json
+Content-Length: 234
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Conference #2",
+  "description": "Lorem ipsum #2",
+  "hostId": "e7a804cd-0367-4789-87aa-063d375c8513",
+  "location": "Warszawa",
+  "logoUrl": null,
+  "participantsLimit": 10,
+  "from": "2021-05-11",
+  "to": "2021-05-14"
+}
+
+<> 2026-04-13T235341.500.txt
+
+###
+
+POST http://localhost:5192/conferences-module/conferences
+Content-Type: application/json
+Content-Length: 234
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Conference #2",
+  "description": "Lorem ipsum #2",
+  "hostId": "e7a804cd-0367-4789-87aa-063d375c8513",
+  "location": "Warszawa",
+  "logoUrl": null,
+  "participantsLimit": 10,
+  "from": "2021-05-11",
+  "to": "2021-05-14"
+}
+
+###
+
+POST http://localhost:5192/conferences-module/conferences
+Content-Type: application/json
+Content-Length: 234
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Conference #2",
+  "description": "Lorem ipsum #2",
+  "hostId": "e7a804cd-0367-4789-87aa-063d375c8513",
+  "location": "Warszawa",
+  "logoUrl": null,
+  "participantsLimit": 10,
+  "from": "2021-05-11",
+  "to": "2021-05-14"
+}
+
+<> 2026-04-13T234530.500.txt
+
+###
+
+POST http://localhost:5192/conferences-module/conferences
+Content-Type: application/json
+Content-Length: 234
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Conference #2",
+  "description": "Lorem ipsum #2",
+  "hostId": "e7a804cd-0367-4789-87aa-063d375c8513",
+  "location": "Warszawa",
+  "logoUrl": null,
+  "participantsLimit": 10,
+  "from": "2021-05-11",
+  "to": "2021-05-14"
+}
+
+<> 2026-04-13T234443.500.txt
+
+###
+
+POST http://localhost:5192/conferences-module/conferences
+Content-Type: application/json
+Content-Length: 234
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Conference #2",
+  "description": "Lorem ipsum #2",
+  "hostId": "e7a804cd-0367-4789-87aa-063d375c8513",
+  "location": "Warszawa",
+  "logoUrl": null,
+  "participantsLimit": 10,
+  "from": "2021-05-11",
+  "to": "2021-05-14"
+}
+
+<> 2026-04-13T234341.500.txt
+
+###
+
+POST http://localhost:5192/conferences-module/conferences
+Content-Type: application/json
+Content-Length: 234
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Conference #2",
+  "description": "Lorem ipsum #2",
+  "hostId": "e7a804cd-0367-4789-87aa-063d375c8513",
+  "location": "Warszawa",
+  "logoUrl": null,
+  "participantsLimit": 10,
+  "from": "2021-05-11",
+  "to": "2021-05-14"
+}
+
+<> 2026-04-13T234304.500.txt
+
+###
+
+POST http://localhost:5192/conferences-module/conferences
+Content-Type: application/json
+Content-Length: 234
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Conference #2",
+  "description": "Lorem ipsum #2",
+  "hostId": "e7a804cd-0367-4789-87aa-063d375c8513",
+  "location": "Warszawa",
+  "logoUrl": null,
+  "participantsLimit": 10,
+  "from": "2021-05-11",
+  "to": "2021-05-14"
+}
+
+<> 2026-04-13T234243.500.txt
+
+###
+
+POST http://localhost:5192/conferences-module/conferences
+Content-Type: application/json
+Content-Length: 234
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Conference #2",
+  "description": "Lorem ipsum #2",
+  "hostId": "e7a804cd-0367-4789-87aa-063d375c8513",
+  "location": "Warszawa",
+  "logoUrl": null,
+  "participantsLimit": 10,
+  "from": "2026-05-11",
+  "to": "2026-05-14"
+}
+
+<> 2026-04-13T234130.500.txt
+
+###
+
+GET http://localhost:5192/conferences-module/hosts/e7a804cd-0367-4789-87aa-063d375c8513
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-04-13T234100.200.json
+
+###
+
+POST http://localhost:5192/conferences-module/hosts
+Content-Type: application/json
+Content-Length: 65
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Host #1",
+  "description": "Host's description #1"
+}
+
+###
+
+POST http://localhost:5192/conferences-module/hosts
+Content-Type: application/json
+Content-Length: 64
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Host #1"
+  "description": "Host's description #1"
+}
+
+<> 2026-04-13T233756.400.json
+
+###
+
+POST http://localhost:5192/conferences-module/hosts
+Content-Type: application/json
+Content-Length: 4
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+
+}
+
+<> 2026-04-13T233724.400.json
+
+###
+
+PUT http://localhost:5192/conferences-module/hosts/f245ee24-4751-4983-8c45-7204f35e6bb4
+Content-Type: application/json
+Content-Length: 59
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+    "name": "Host #4",
+    "description": "Lorem Ipsum"
+}
+
+<> 2026-04-13T170211.400.json
+
+###
+
+POST http://localhost:5192/conferences-module/conferences
+Content-Type: application/json
+Content-Length: 120
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "location": "Warszawa",
+  "logoUrl": null,
+  "participantsLimit": 10,
+  "from": "2026-05-11",
+  "to": "2026-05-14"
+}
+
+<> 2026-04-13T164928.400.json
+
+###
+
+POST http://localhost:5192/conferences-module/conferences
+Content-Type: application/json
+Content-Length: 155
+User-Agent: IntelliJ HTTP Client/JetBrains Rider 2026.1.0.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "description": "Lorem ipsum #2",
+  "location": "Warszawa",
+  "logoUrl": null,
+  "participantsLimit": 10,
+  "from": "2026-05-11",
+  "to": "2026-05-14"
+}
+
+<> 2026-04-13T164923.400.json
+
+###
+
